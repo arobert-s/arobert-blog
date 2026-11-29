@@ -13,7 +13,7 @@ export const links = {
 };
 
 export const taller = {
-  intro: 'El oficio de las manos: ingeniería, agentes y automatizaciones que trabajan mientras uno piensa.',
+  intro: 'Ingeniería, agentes y automatizaciones con IA.',
   items: [
     { title: 'AI Engineering', text: '[Una línea: agentes con IA y desarrollo web que quieras destacar.]', href: '#' },
     { title: 'Automation', text: '[Una línea sobre un flujo que ahorra horas a alguien real.]', href: '#' },
@@ -29,25 +29,25 @@ export const temenos = {
 export const cruces = [
   {
     title: 'La Síntesis',
-    text: 'Podcast de pensamiento crítico. Herramientas para usar la inteligencia artificial con criterio, desde la ética que propone la tradición.',
+    text: 'Podcast de pensamiento crítico sobre IA: herramientas para usarla con criterio, desde la ética de la tradición.',
     cta: 'Escuchar el podcast →',
     href: links.podcast,
   },
   {
     title: '[Sistema de agentes y las doce casas]',
-    text: '[Una línea: cómo una estructura antigua ordena un sistema de inteligencia artificial.]',
+    text: '[Una línea: cómo las doce casas astrológicas organizan un sistema de agentes.]',
     cta: 'Leer el caso →',
     href: '#',
   },
   {
     title: '[Una lectura convertida en herramienta]',
-    text: '[Una línea: un texto antiguo que terminó siendo código.]',
+    text: '[Una línea: una lectura que terminó siendo una herramienta.]',
     cta: 'Ver el proyecto →',
     href: '#',
   },
   {
     title: 'Música',
-    text: 'Ruido con intención. [Nombre del proyecto musical], rock y punk hechos en el taller, con un primer tema en camino.',
+    text: 'Rock y punk. [Nombre del proyecto musical], con un primer tema en camino.',
     cta: 'Escuchar →',
     href: '#',
   },
