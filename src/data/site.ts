@@ -1,6 +1,6 @@
 // Todo el contenido editable del sitio vive aquí. '#' = enlace pendiente.
 export const links = {
-  email: '#',
+  email: 'mailto:alrobertserpell@gmail.com',
   github: '#',
   linkedin: '#',
   instagram: '#',
