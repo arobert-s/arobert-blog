@@ -25,4 +25,3 @@ Settings → Pages → Source: **GitHub Actions**.
 - Enlaces reales en `src/data/site.ts` (GitHub, Substack, Source Library, redes, podcast)
 - Contenido de los proyectos de Taller y de "Donde se tocan"
 - Página `/cv`
-- Correo en `src/pages/privacidad.astro`
