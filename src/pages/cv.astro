@@ -2,12 +2,32 @@
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { cv } from '../data/cv';
+import { links } from '../data/site';
 ---
-<Base title="CV — Álvaro Robert">
+<Base title="CV — Álvaro Robert" description="Ingeniero Civil Industrial en TI: IA, automatización, análisis de datos y control de gestión." narrow>
   <Header />
-  <main class="prose">
-    <h1>CV</h1>
-    <p class="muted">[Pendiente: experiencia, proyectos de desarrollo web, agentes y automatizaciones con IA.]</p>
+  <main class="prose cv">
+    <h1>{cv.nombre}</h1>
+    <p class="date"><a href={links.email}>alrobertserpell@gmail.com</a></p>
+
+    <h2>Resumen profesional</h2>
+    <p>{cv.resumen}</p>
+
+    <h2>Experiencia laboral</h2>
+    {cv.experiencia.map((e) => (
+      <div class="job">
+        <h3>{e.empresa}</h3>
+        <p class="meta">{e.cargo} · {e.periodo}</p>
+        <ul>{e.puntos.map((p) => <li>{p}</li>)}</ul>
+      </div>
+    ))}
+
+    <h2>Formación académica</h2>
+    <ul>{cv.formacion.map((f) => <li>{f}</li>)}</ul>
+
+    <h2>Idiomas</h2>
+    <p>{cv.idiomas}</p>
   </main>
   <Footer />
 </Base>
