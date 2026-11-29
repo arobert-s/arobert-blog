@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { links, taller, temenos, cruces, redes } from '../data/site';
+---
+<Base title="Álvaro Robert — el taller y el templo">
+  <Header />
+
+  <section class="hero">
+    <svg viewBox="0 0 96 48" width="96" height="48" aria-hidden="true" fill="none" stroke="#D8C9A0" stroke-width="1"><circle cx="36" cy="24" r="22" /><circle cx="60" cy="24" r="22" /></svg>
+    <p class="eyebrow">Builder | Ingeniero | Humanista</p>
+    <h1>El taller y el templo</h1>
+    <p class="lead">Ingeniero que construye sistemas con inteligencia artificial y los piensa con el criterio de quienes meditaron antes de las máquinas. Dos oficios que se parecen más de lo que se cree.</p>
+    <p class="tags">AI Engineering | Automation | EdTech | Humanist Educator | Investigator</p>
+    <div class="links">
+      <a href="#taller">Entrar al taller →</a>
+      <a href="#temenos">Cruzar al recinto →</a>
+    </div>
+  </section>
+
+  <section class="duo">
+    <article class="panel" id="taller">
+      <h2>Taller</h2>
+      <p>{taller.intro}</p>
+      <ul>
+        {taller.items.map((i) => (
+          <li><a href={i.href}>{i.title}</a><br /><small>{i.text}</small></li>
+        ))}
+      </ul>
+      <div class="links">
+        <a href={links.notasLibros}>Apuntes al margen de libros técnicos →</a>
+        <a href={links.github}>GitHub →</a>
+      </div>
+    </article>
+
+    <article class="panel" id="temenos">
+      <h2>Témenos</h2>
+      <p>{temenos.intro}</p>
+      <ul>
+        {temenos.items.map((i) => <li>{i}</li>)}
+      </ul>
+      <div class="links">
+        <a href={links.substack}>Leer Taller Témenos →</a>
+        <a href={links.sourceLibrary}>Source Library →</a>
+      </div>
+      <p class="tags">Humanist Educator | Investigator</p>
+    </article>
+  </section>
+
+  <section id="cruces">
+    <h2>Donde se tocan</h2>
+    <p class="muted" style="margin:12px 0 32px;max-width:680px">Lo que nace cuando el taller y el recinto se hablan.</p>
+    <div class="cards">
+      {cruces.map((c) => (
+        <article class="card">
+          <h3>{c.title}</h3>
+          <p>{c.text}</p>
+          <a href={c.href}>{c.cta}</a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto y redes</h2>
+    <p class="muted" style="margin:24px 0;max-width:680px">Para colaborar, escribe por correo. El resto está en estas redes.</p>
+    <div class="links">
+      {redes.map(([name, href]) => <a href={href}>{name}</a>)}
+    </div>
+  </section>
+
+  <Footer />
+</Base>
