@@ -1,7 +1,7 @@
 export const cv = {
   nombre: 'Álvaro Ignacio Robert Serpell',
   resumen:
-    'Ingeniero Civil Industrial especializado en Tecnologías de Información, con experiencia en proyectos, análisis de datos, mejora de procesos y control de gestión. Ha trabajado en startups y en empresas del grupo EBCO y Ultramar, optimizando la gestión financiera y operativa y desarrollando herramientas de análisis que mejoran la toma de decisiones. Se destaca por su pensamiento sistémico, su capacidad para desarrollarse en entornos productivos y su compromiso con resultados medibles.',
+    'Ingeniero Civil Industrial especializado en Tecnologías de Información, con sólida experiencia en proyectos, análisis de datos, mejora de procesos y control de gestión. Ha colaborado con startups y grandes empresas, optimizando la gestión financiera y operativa y desarrollando herramientas de análisis que mejoran la toma de decisiones. Se destaca por su pensamiento sistémico, su capacidad para desarrollarse en entornos productivos y su compromiso con resultados medibles.',
   experiencia: [
     {
       empresa: 'Megacentro',
