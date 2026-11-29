@@ -4,18 +4,18 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { links, taller, temenos, cruces, redes } from '../data/site';
 ---
-<Base title="Álvaro Robert — el taller y el templo">
+<Base title="Álvaro Robert — ingeniería de IA y humanidades">
   <Header />
 
   <section class="hero">
     <svg viewBox="0 0 96 48" width="96" height="48" aria-hidden="true" fill="none" stroke="#D8C9A0" stroke-width="1"><circle cx="36" cy="24" r="22" /><circle cx="60" cy="24" r="22" /></svg>
     <p class="eyebrow">Builder | Ingeniero | Humanista</p>
-    <h1>El taller y el templo</h1>
-    <p class="lead">Ingeniero que construye sistemas con inteligencia artificial y los piensa con el criterio de quienes meditaron antes de las máquinas. Dos oficios que se parecen más de lo que se cree.</p>
+    <h1>Álvaro Robert</h1>
+    <p class="lead">Construyo agentes y automatizaciones con inteligencia artificial. También estudio y enseño filosofía, religiones comparadas y tradiciones antiguas. Aquí está todo en un solo lugar.</p>
     <p class="tags">AI Engineering | Automation | EdTech | Humanist Educator | Investigator</p>
     <div class="links">
-      <a href="#taller">Entrar al taller →</a>
-      <a href="#temenos">Cruzar al recinto →</a>
+      <a href="#taller">Ver proyectos →</a>
+      <a href="#temenos">Ver estudios →</a>
     </div>
   </section>
 
@@ -50,7 +50,7 @@ import { links, taller, temenos, cruces, redes } from '../data/site';
 
   <section id="cruces">
     <h2>Donde se tocan</h2>
-    <p class="muted" style="margin:12px 0 32px;max-width:680px">Lo que nace cuando el taller y el recinto se hablan.</p>
+    <p class="muted" style="margin:12px 0 32px;max-width:680px">Proyectos que mezclan tecnología y humanidades.</p>
     <div class="cards">
       {cruces.map((c) => (
         <article class="card">
