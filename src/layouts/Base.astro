@@ -1,0 +1,21 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string; narrow?: boolean }
+const { title, description = 'Ingeniero que construye sistemas con inteligencia artificial y los piensa con el criterio de la tradición.', narrow = false } = Astro.props;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&family=Cinzel:wght@400;700&display=swap" />
+  </head>
+  <body>
+    <div class={narrow ? 'wrap narrow' : 'wrap'}>
+      <slot />
+    </div>
+  </body>
+</html>
