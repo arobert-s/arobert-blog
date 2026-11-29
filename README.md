@@ -18,7 +18,7 @@ npm run dev
 
 ## Publicación
 
-Settings → Pages → Source: **GitHub Actions**. Con dominio propio: en `astro.config.mjs` poner `site` con el dominio y quitar `base`, y agregar `public/CNAME`.
+Settings → Pages → Source: **GitHub Actions**. 
 
 ## Pendientes
 
@@ -26,4 +26,3 @@ Settings → Pages → Source: **GitHub Actions**. Con dominio propio: en `astro
 - Contenido de los proyectos de Taller y de "Donde se tocan"
 - Página `/cv`
 - Correo en `src/pages/privacidad.astro`
-- Dominio propio
