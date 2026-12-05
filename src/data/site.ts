@@ -14,15 +14,15 @@ export const links = {
   substack: 'https://tallertemenos.substack.com/',
   sourceLibrary: '#',
   podcast: '#',
-  notasLibros: '#',
+  notasLibros: '/cuaderno',
 };
 
 export const taller = {
   intro: 'Ingeniería, agentes y automatizaciones con IA.',
   items: [
-    { title: 'AI Engineering', text: '[Una línea: agentes con IA y desarrollo web que quieras destacar.]', href: '#' },
+    { title: 'AI Engineering', text: 'Andi: agente de onboarding con RAG en n8n, pgvector en Supabase y modelos locales con Ollama.', href: 'https://github.com/arobert-s/agente-rag-onboarding' },
     { title: 'Automation', text: '[Una línea sobre un flujo que ahorra horas a alguien real.]', href: '#' },
-    { title: 'EdTech', text: '[Una línea sobre tu trabajo en tecnología educativa.]', href: '#' },
+    { title: 'EdTech', text: 'Cuaderno público: apuntes de lectura de libros técnicos.', href: '/cuaderno' },
   ],
 };
 

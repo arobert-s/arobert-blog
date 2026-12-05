@@ -85,3 +85,13 @@ body::before { content: ''; position: fixed; inset: 0; z-index: 0; pointer-event
 #taller { position: relative; overflow: hidden; }
 #taller::before { content: ''; position: absolute; inset: 0; z-index: 0; background: url('/leonardo.jpg') center / cover no-repeat; filter: invert(1) grayscale(1); opacity: 0.2; }
 #taller > * { position: relative; z-index: 1; }
+
+/* cuaderno */
+.notas { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.notas li { display: flex; flex-direction: column; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 20px; }
+.meta { font-family: var(--mono); font-size: 13px; color: var(--gold); }
+.nota h2, .nota h3 { margin-top: 24px; }
+.nota ul, .nota ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
+.nota pre { overflow-x: auto; padding: 16px; background: #34353d; border: 1px solid var(--line); font-size: 15px; }
+.nota code { font-family: var(--mono); font-size: 0.9em; }
+.nota blockquote { margin: 0; padding-left: 20px; border-left: 2px solid var(--gold); color: var(--muted); }

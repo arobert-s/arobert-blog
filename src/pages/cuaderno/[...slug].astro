@@ -1,0 +1,24 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+export async function getStaticPaths() {
+  const notas = (await getCollection('cuaderno')).filter((n) => !n.data.borrador);
+  return notas.map((n) => ({ params: { slug: n.id }, props: { nota: n } }));
+}
+const { nota } = Astro.props;
+const { Content } = await render(nota);
+const fecha = nota.data.fecha.toLocaleDateString('es-CL', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<Base title={`${nota.data.title} — Cuaderno`} narrow>
+  <Header />
+  <main class="prose nota">
+    <p class="date"><a href="/cuaderno">← Cuaderno</a></p>
+    <h1>{nota.data.title}</h1>
+    <p class="meta">{nota.data.libro && <>{nota.data.libro}{nota.data.autor && <>, {nota.data.autor}</>} · </>}{fecha}</p>
+    <Content />
+  </main>
+  <Footer />
+</Base>

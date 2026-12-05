@@ -26,3 +26,7 @@ Settings → Pages → Source: **GitHub Actions**.
 - Poner indexable = true en src/data/site.ts y borrar public/robots.txt al publicar
 - Contenido de los proyectos de Taller y de "Donde se tocan"
 - Página `/cv`
+
+## Cuaderno
+
+Notas en `src/content/cuaderno/*.md` (copiar `_plantilla.md`, quitar el guion bajo y poner `borrador: false`). Se publican en `/cuaderno`.

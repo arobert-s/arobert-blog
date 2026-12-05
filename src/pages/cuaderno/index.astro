@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const notas = (await getCollection('cuaderno'))
+  .filter((n) => !n.data.borrador)
+  .sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime());
+const fmt = (d: Date) => d.toLocaleDateString('es-CL', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<Base title="Cuaderno — Álvaro Robert" description="Apuntes de lectura de libros técnicos, en público." narrow>
+  <Header />
+  <main class="prose">
+    <h1>Cuaderno</h1>
+    <p class="muted">Apuntes al margen de los libros técnicos que leo: ideas, dudas y ejemplos, escritos en público.</p>
+    {notas.length === 0 ? (
+      <p class="muted">Las primeras notas están en camino.</p>
+    ) : (
+      <ul class="notas">
+        {notas.map((n) => (
+          <li>
+            <a href={`/cuaderno/${n.id}`}>{n.data.title}</a>
+            <span class="meta">{n.data.libro && <>{n.data.libro} · </>}{fmt(n.data.fecha)}</span>
+          </li>
+        ))}
+      </ul>
+    )}
+  </main>
+  <Footer />
+</Base>
