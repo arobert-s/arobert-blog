@@ -22,6 +22,7 @@ Settings → Pages → Source: **GitHub Actions**.
 
 ## Pendientes
 
-- Enlaces reales en `src/data/site.ts` (GitHub, Substack, Source Library, redes, podcast)
+- Enlaces reales en src/data/site.ts: lo pendiente ('#' o [corchetes]) no se muestra
+- Poner indexable = true en src/data/site.ts y borrar public/robots.txt al publicar
 - Contenido de los proyectos de Taller y de "Donde se tocan"
 - Página `/cv`

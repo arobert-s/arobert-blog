@@ -1,5 +1,5 @@
 export const cv = {
-  nombre: 'Álvaro Ignacio Robert Serpell',
+  nombre: 'Álvaro Robert',
   resumen:
     'Ingeniero Civil Industrial especializado en Tecnologías de Información, con sólida experiencia en proyectos, análisis de datos, mejora de procesos y control de gestión. Ha colaborado con startups y grandes empresas, optimizando la gestión financiera y operativa y desarrollando herramientas de análisis que mejoran la toma de decisiones. Se destaca por su pensamiento sistémico, su capacidad para desarrollarse en entornos productivos y su compromiso con resultados medibles.',
   experiencia: [
@@ -40,6 +40,10 @@ export const cv = {
   formacion: [
     'Universidad Adolfo Ibáñez, Ingeniero Civil Industrial con mención en Tecnologías de la Información (2019 – 2023).',
     'Certificación Power BI – Gestión Global (2023).',
+  ],
+  aparte: [
+    'Taller Témenos: publicación en Substack sobre humanidades, religiones y filosofía.',
+    'La Síntesis: podcast de pensamiento crítico sobre el uso de la IA con criterio y ética.',
   ],
   idiomas: 'Inglés conversacional avanzado (intercambio en Inglaterra, 2016). Alemán nivel básico.',
 };

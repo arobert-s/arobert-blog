@@ -1,4 +1,9 @@
-// Todo el contenido editable del sitio vive aquí. '#' = enlace pendiente.
+// Todo el contenido editable del sitio vive aquí.
+// '#' o texto entre [corchetes] = pendiente: no se muestra en el sitio.
+// Cambiar a true cuando el sitio esté completo para que lo indexen los buscadores.
+export const indexable = false;
+
+export const pendiente = (v: string) => v === '#' || v.includes('[');
 export const links = {
   email: 'mailto:alrobertserpell@gmail.com',
   github: '#',

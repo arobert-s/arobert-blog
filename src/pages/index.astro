@@ -2,7 +2,9 @@
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { links, taller, temenos, cruces, redes } from '../data/site';
+import { links, taller, temenos, cruces, redes, pendiente } from '../data/site';
+const crucesOk = cruces.filter((c) => !pendiente(c.title) && !pendiente(c.text));
+const redesOk = redes.filter(([, href]) => !pendiente(href));
 ---
 <Base title="Álvaro Robert — ingeniería de IA y humanidades">
   <Header />
@@ -12,7 +14,6 @@ import { links, taller, temenos, cruces, redes } from '../data/site';
     <p class="eyebrow">Builder | Ingeniero | Humanista</p>
     <h1>Álvaro Robert</h1>
     <p class="lead">Construyo agentes y automatizaciones con inteligencia artificial. También estudio y enseño filosofía, religiones comparadas y tradiciones antiguas. Aquí está todo en un solo lugar.</p>
-    <p class="tags">AI Engineering | Automation | EdTech | Humanist Educator | Investigator</p>
     <div class="links">
       <a href="#taller">Ver proyectos →</a>
       <a href="#temenos">Ver estudios →</a>
@@ -25,12 +26,15 @@ import { links, taller, temenos, cruces, redes } from '../data/site';
       <p>{taller.intro}</p>
       <ul>
         {taller.items.map((i) => (
-          <li><a href={i.href}>{i.title}</a><br /><small>{i.text}</small></li>
+          <li>
+            {pendiente(i.href) ? i.title : <a href={i.href}>{i.title}</a>}
+            {!pendiente(i.text) && <><br /><small>{i.text}</small></>}
+          </li>
         ))}
       </ul>
       <div class="links">
-        <a href={links.notasLibros}>Apuntes al margen de libros técnicos →</a>
-        <a href={links.github}>GitHub →</a>
+        {!pendiente(links.notasLibros) && <a href={links.notasLibros}>Apuntes al margen de libros técnicos →</a>}
+        {!pendiente(links.github) && <a href={links.github}>GitHub →</a>}
       </div>
     </article>
 
@@ -41,10 +45,9 @@ import { links, taller, temenos, cruces, redes } from '../data/site';
         {temenos.items.map((i) => <li>{i}</li>)}
       </ul>
       <div class="links">
-        <a href={links.substack}>Leer Taller Témenos →</a>
-        <a href={links.sourceLibrary}>Source Library →</a>
+        {!pendiente(links.substack) && <a href={links.substack}>Leer Taller Témenos →</a>}
+        {!pendiente(links.sourceLibrary) && <a href={links.sourceLibrary}>Source Library →</a>}
       </div>
-      <p class="tags">Humanist Educator | Investigator</p>
     </article>
   </section>
 
@@ -52,11 +55,11 @@ import { links, taller, temenos, cruces, redes } from '../data/site';
     <h2>Donde se tocan</h2>
     <p class="muted" style="margin:12px 0 32px;max-width:680px">Proyectos que mezclan tecnología y humanidades.</p>
     <div class="cards">
-      {cruces.map((c) => (
+      {crucesOk.map((c) => (
         <article class="card">
           <h3>{c.title}</h3>
           <p>{c.text}</p>
-          <a href={c.href}>{c.cta}</a>
+          {!pendiente(c.href) && <a href={c.href}>{c.cta}</a>}
         </article>
       ))}
     </div>
@@ -66,7 +69,7 @@ import { links, taller, temenos, cruces, redes } from '../data/site';
     <h2>Contacto y redes</h2>
     <p class="muted" style="margin:24px 0;max-width:680px">Para colaborar, escribe por correo. El resto está en estas redes.</p>
     <div class="links">
-      {redes.map(([name, href]) => <a href={href}>{name}</a>)}
+      {redesOk.map(([name, href]) => <a href={href}>{name}</a>)}
     </div>
   </section>
 
