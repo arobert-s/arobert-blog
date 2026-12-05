@@ -77,3 +77,11 @@ body { overflow-x: hidden; }
 .cv .job { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
 .cv .job h3 { font-weight: 700; font-size: 17px; letter-spacing: 0.06em; }
 .cv .meta { font-family: var(--mono); font-size: 13px; color: var(--gold); }
+
+/* textura: cuaderno de Leonardo */
+body { position: relative; }
+body::before { content: ''; position: fixed; inset: 0; z-index: 0; pointer-events: none; background: url('/leonardo.jpg') center / cover no-repeat; filter: invert(1) grayscale(1); opacity: 0.06; }
+.wrap { position: relative; z-index: 1; }
+#taller { position: relative; overflow: hidden; }
+#taller::before { content: ''; position: absolute; inset: 0; z-index: 0; background: url('/leonardo.jpg') center / cover no-repeat; filter: invert(1) grayscale(1); opacity: 0.12; }
+#taller > * { position: relative; z-index: 1; }
