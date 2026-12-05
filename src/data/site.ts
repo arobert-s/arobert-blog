@@ -5,7 +5,7 @@ export const indexable = false;
 
 export const pendiente = (v: string) => v === '#' || v.includes('[');
 export const links = {
-  email: 'mailto:alrobertserpell@gmail.com',
+  email: 'mailto:hola@arobert.dev',
   github: '#',
   linkedin: '#',
   instagram: '#',
