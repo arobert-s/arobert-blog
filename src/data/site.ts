@@ -6,12 +6,12 @@ export const indexable = false;
 export const pendiente = (v: string) => v === '#' || v.includes('[');
 export const links = {
   email: 'mailto:hola@arobert.dev',
-  github: '#',
+  github: 'https://github.com/arobert-s',
   linkedin: '#',
   instagram: '#',
   x: '#',
   youtube: '#',
-  substack: '#',
+  substack: 'https://tallertemenos.substack.com/',
   sourceLibrary: '#',
   podcast: '#',
   notasLibros: '#',

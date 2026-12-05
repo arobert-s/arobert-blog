@@ -80,8 +80,8 @@ body { overflow-x: hidden; }
 
 /* textura: cuaderno de Leonardo */
 body { position: relative; }
-body::before { content: ''; position: fixed; inset: 0; z-index: 0; pointer-events: none; background: url('/leonardo.jpg') center / cover no-repeat; filter: invert(1) grayscale(1); opacity: 0.06; }
+body::before { content: ''; position: fixed; inset: 0; z-index: 0; pointer-events: none; background: url('/leonardo.jpg') center / cover no-repeat; filter: invert(1) grayscale(1); opacity: 0.13; }
 .wrap { position: relative; z-index: 1; }
 #taller { position: relative; overflow: hidden; }
-#taller::before { content: ''; position: absolute; inset: 0; z-index: 0; background: url('/leonardo.jpg') center / cover no-repeat; filter: invert(1) grayscale(1); opacity: 0.12; }
+#taller::before { content: ''; position: absolute; inset: 0; z-index: 0; background: url('/leonardo.jpg') center / cover no-repeat; filter: invert(1) grayscale(1); opacity: 0.2; }
 #taller > * { position: relative; z-index: 1; }
