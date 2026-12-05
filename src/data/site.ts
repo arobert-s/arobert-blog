@@ -21,7 +21,7 @@ export const taller = {
   intro: 'Ingeniería, agentes y automatizaciones con IA.',
   items: [
     { title: 'AI Engineering', text: 'Andi: agente de onboarding con RAG en n8n, pgvector en Supabase y modelos locales con Ollama.', href: 'https://github.com/arobert-s/agente-rag-onboarding' },
-    { title: 'Automation', text: '[Una línea sobre un flujo que ahorra horas a alguien real.]', href: '#' },
+    { title: 'Automation', text: 'VITA: doce agentes y un orquestador sobre Hermes que delegan, vigilan el avance y conducen una revisión trimestral desde Telegram.', href: 'https://github.com/arobert-s/hermes-vita' },
     { title: 'EdTech', text: 'Cuaderno público: apuntes de lectura de libros técnicos.', href: '/cuaderno' },
   ],
 };
@@ -37,12 +37,6 @@ export const cruces = [
     text: 'Podcast de pensamiento crítico sobre IA: herramientas para usarla con criterio, desde la ética de la tradición.',
     cta: 'Escuchar el podcast →',
     href: links.podcast,
-  },
-  {
-    title: '[Sistema de agentes y las doce casas]',
-    text: '[Una línea: cómo las doce casas astrológicas organizan un sistema de agentes.]',
-    cta: 'Leer el caso →',
-    href: '#',
   },
   {
     title: '[Una lectura convertida en herramienta]',
